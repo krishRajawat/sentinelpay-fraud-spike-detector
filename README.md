@@ -1,5 +1,4 @@
-# sentinelpay-fraud-spike-detector
-AI-powered fraud-spike detector for transactional risk — built for Razorpay AI Builder Internship 2026
+
 # 🛡️ SentinelPay — Fraud-Spike Detector for Transactional Risk
 
 **Electrical Engineer by training ⚡ | AI Specialist by passion 🤖**
