@@ -7,9 +7,9 @@
 
 ## 📝 Project Overview
 
-**SentinelPay** is a defense-only fraud-spike detection engine built for the **Razorpay AI Builder Internship 2026 — Track 02: AI Risk Manager**. It addresses a core problem in transactional risk: genuine fraud is a rare minority against a majority of legitimate traffic, so models optimized purely for accuracy default to predicting "normal" and miss the cases that actually cost merchants money through fraud, returns, and chargebacks.
+**SentinelPay** is a defense-only fraud-spike detection engine built for the **Razorpay AI Builder Internship 2026 - Track 02: AI Risk Manager**. It addresses a core problem in transactional risk: genuine fraud is a rare minority against a majority of legitimate traffic, so models optimized purely for accuracy default to predicting "normal" and miss the cases that actually cost merchants money through fraud, returns, and chargebacks.
 
-The system scores transactions in real time using behavioral risk signals — amount deviation, transaction velocity, device recognition, geo consistency, and merchant risk — and reports honest precision, recall, and false-positive cost on a held-out test set, rather than a single misleading accuracy number.
+The system scores transactions in real time using behavioral risk signals - amount deviation, transaction velocity, device recognition, geo consistency, and merchant risk - and reports honest precision, recall, and false-positive cost on a held-out test set, rather than a single misleading accuracy number.
 
 ---
 
